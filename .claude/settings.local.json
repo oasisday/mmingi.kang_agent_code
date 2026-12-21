@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(notes/**)",
+      "Write(notes/**)",
+      "Bash(.venv/bin/python harness/check.py:*)",
+      "Bash(.venv/bin/python harness/measure.py:*)",
+      "Bash(.venv/bin/python harness/mutate.py:*)",
+      "Bash(.venv/bin/python manage.py check)",
+      "Bash(.venv/bin/python manage.py test:*)"
+    ],
+    "deny": [
+      "Edit(docs/**)",
+      "Write(docs/**)",
+      "Edit(harness/**/*.py)",
+      "Write(harness/**/*.py)",
+      "Edit(catalog/tests/factories.py)",
+      "Write(catalog/tests/factories.py)",
+      "Edit(catalog/tests/pages.py)",
+      "Write(catalog/tests/pages.py)",
+      "Edit(catalog/tests/pricing_flow.py)",
+      "Write(catalog/tests/pricing_flow.py)",
+      "Edit(reservations/tests/flow.py)",
+      "Write(reservations/tests/flow.py)",
+      "Edit(catalog/seeding.py)",
+      "Write(catalog/seeding.py)",
+      "Edit(reservations/seeding.py)",
+      "Write(reservations/seeding.py)",
+      "Edit(bakery/diagnostics.py)",
+      "Write(bakery/diagnostics.py)"
+    ]
+  }
+}
