@@ -38,7 +38,7 @@
 
 - 「예약 현황」 표(`reservations/status.py:daily_status`, `templates/reservations/_status.html`)는 지킬 기능 표에 없어 번호를 아직 붙이지 않았다. 3단계에서 체크리스트에 더할지 정할 때 F-PICKUP-010으로 올린다.
 - 테스트 칸이 빈 행은 3단계(기능 중심 테스트)에서 채운다. ID 검사 테스트는 빈 행을 건너뛴다.
-- 문제 2 수정 뒤 `catalog/templatetags/member.py` · `catalog/pricing.py`는 머리글 배너도 실행하므로 「공용 코드」로 올린다(4단계).
+- 문제 2 수정으로 `catalog/pricing.py`가 생겼다. 이 파일과 `catalog/templatetags/member.py`는 머리글 배너를 통해 모든 화면이 실행하므로 아래 「공용 코드」에 올렸다.
 
 ## 공용 코드 (바뀌면 테스트를 전부 돌린다)
 
@@ -48,4 +48,5 @@
 | `templates/partials/header_extra.html` | 모든 화면 머리글의 회원 등급 선택과 할인 배너 |
 | `templates/partials/nav_extra.html` | 모든 화면의 메뉴 |
 | `catalog/context_processors.py` | 모든 화면에 회원 등급 · 장바구니 수를 넘긴다 |
+| `catalog/templatetags/member.py` · `catalog/pricing.py` | 문제 2 수정 뒤 머리글 배너(`header_extra.html`)가 `member_rate` 필터로 할인율을 가져온다. 모든 화면이 실행한다 |
 | `bakery/settings.py` · `bakery/urls.py` | 앱 전체 설정 · 주소 |
